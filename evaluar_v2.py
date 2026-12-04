@@ -61,6 +61,9 @@ ds = (
 probabilidades = modelo.predict(ds, verbose=1)
 pred = np.argmax(probabilidades, axis=1)
 
+np.save("predicciones_resnet50v2.npy", pred)
+np.save("etiquetas_reales_v2.npy", yte)
+
 
 # ---------------------------------------------------------------
 # 3. Calcular métricas globales

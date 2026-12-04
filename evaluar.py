@@ -63,6 +63,9 @@ pred = np.argmax(
     axis=1
 )
 
+np.save("predicciones_cnn_v1.npy", pred)
+np.save("etiquetas_reales.npy", yte)
+
 exactitud = accuracy_score(yte, pred)
 
 precision = precision_score(
